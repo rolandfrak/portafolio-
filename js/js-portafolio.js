@@ -110,15 +110,15 @@ const disenoProjects = [
         titulo: "Tec Ruiz",
         descripcion: "Elementos usados en el diseño de sitio web Tec Ruiz, Blog y portafolio",
         imagen: "img/logo.png",
-        herramientas: ["Inkscape","Logo", "Vector"], // Corrección tipográfica aplicada
+        herramientas: ["Corel Draw","Logo", "Vector"], // Corrección tipográfica aplicada
         tipo: "Logo"
     },
     {
         id: "rapi-ruiz",
         titulo: "Rapi Ruiz",
         descripcion: "Local de comida rapida Rapi Ruiz",
-        imagen: "img/logo.png",
-        herramientas: ["Inkscape","Logo", "Vector"], // Corrección tipográfica aplicada
+        imagen: "img/dis/rapi-ruiz/RAPI-RUIZ-Logo.png",
+        herramientas: ["Corel Draw","Logo", "Vector"], // Corrección tipográfica aplicada
         tipo: "Logo"
     }
 ];
